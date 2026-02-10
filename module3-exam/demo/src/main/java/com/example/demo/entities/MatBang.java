@@ -1,4 +1,4 @@
-package com.example.demo.entities; // <-- Package chuẩn
+package com.example.demo.entities; 
 
 import java.sql.Date;
 
@@ -45,4 +45,5 @@ public class MatBang {
     public void setNgayBatDau(Date ngayBatDau) { this.ngayBatDau = ngayBatDau; }
     public Date getNgayKetThuc() { return ngayKetThuc; }
     public void setNgayKetThuc(Date ngayKetThuc) { this.ngayKetThuc = ngayKetThuc; }
+
 }
