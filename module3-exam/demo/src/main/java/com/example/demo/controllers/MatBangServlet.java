@@ -1,6 +1,6 @@
-package com.example.demo.controllers; // <-- Package chuẩn
+package com.example.demo.controllers; 
 
-// CÁC DÒNG IMPORT DƯỚI ĐÂY LÀ QUAN TRỌNG NHẤT
+
 import com.example.demo.entities.MatBang;
 import com.example.demo.services.MatBangService;
 import com.example.demo.services.IMatBangService;
@@ -64,4 +64,5 @@ public class MatBangServlet extends HttpServlet {
             resp.sendRedirect("matbang");
         }
     }
+
 }
